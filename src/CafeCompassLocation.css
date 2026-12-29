@@ -1,0 +1,167 @@
+
+/* CafeCompass city-wide search and distance sorting additions */
+
+.location-search-panel {
+  margin: 0 0 18px;
+  padding: 18px;
+  background: #fffefa;
+  border: 1px solid #e8ddd0;
+}
+
+.location-search-row {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.location-search-row:last-of-type {
+  margin-bottom: 0;
+}
+
+.location-search-row label {
+  flex: 1;
+  min-width: 0;
+}
+
+.location-search-row label > span {
+  display: block;
+  margin-bottom: 7px;
+  color: #8b715b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .4px;
+}
+
+.location-input {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #e8ddd0;
+  background: #faf7f1;
+  color: #98775b;
+}
+
+.location-input input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #49362a;
+  font: inherit;
+  font-size: 12px;
+}
+
+.location-search-button,
+.gps-button {
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid #654630;
+  background: #654630;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.location-search-button.secondary {
+  background: #f4ede4;
+  color: #654630;
+  border-color: #e5d8c9;
+}
+
+.location-search-button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.gps-button {
+  width: 46px;
+  padding: 0;
+  background: #fffefa;
+  color: #654630;
+  border-color: #e5d8c9;
+}
+
+.location-help {
+  margin: 12px 0 0;
+  color: #9a8979;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.distance-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.distance-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  background: #f4ede4;
+  color: #76563f;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.distance-pill.nearby {
+  background: #e8f0e5;
+  color: #45633d;
+}
+
+.nearby-label {
+  color: #58764e;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+.cafe-card.nearby-cafe-card {
+  border-left: 3px solid #8ba47e;
+}
+
+.marker-dot.near-marker {
+  background: #66845b;
+  box-shadow: 0 2px 12px #45633d66;
+}
+
+@media (max-width: 760px) {
+  .location-search-row {
+    flex-wrap: wrap;
+  }
+
+  .location-search-row label {
+    flex-basis: 100%;
+  }
+
+  .location-search-button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-search-panel {
+    padding: 12px;
+  }
+
+  .location-search-button {
+    padding: 0 9px;
+    font-size: 10px;
+  }
+
+  .map-footer {
+    flex-wrap: wrap;
+  }
+}
